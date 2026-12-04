@@ -1,0 +1,649 @@
+# Clash Meta / Mihomo merged config
+# Generated at: 2026-12-04 00:57
+# Date: 2026-12-04
+# Source: public node subscriptions 0-4
+# Loaded sources: 0, 1, 2, 3
+# Skipped sources: 4
+# [0] original 243, added 176, duplicate 67
+# [1] original 159, added 113, duplicate 46
+# [2] original 89, added 89, duplicate 0
+# [3] original 11, added 11, duplicate 0
+# Total proxies: 19
+# Availability tested at: 2026-12-04 08:57 CST
+# Availability test URL: https://cp.cloudflare.com/generate_204
+# Availability result: 19/389 passed (374 testable)
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  prefer-h3: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+  - localhost
+  - +.localhost
+  - +.lan
+  - +.local
+  - +.home.arpa
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://223.6.6.6/dns-query#DIRECT
+  proxy-server-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://223.6.6.6/dns-query#DIRECT
+  direct-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://doh.pub/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    geosite:cn:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://doh.pub/dns-query#DIRECT
+  nameserver:
+  - https://1.1.1.1/dns-query
+  - https://1.0.0.1/dns-query
+proxies:
+- type: vless
+  name: '[测速失败] ❓未知丨yoyapai.com (57)'
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  tls: true
+  servername: edge.yzkvm.top
+  sni: edge.yzkvm.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
+- type: vless
+  name: '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  server: 104.18.42.98
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  servername: jp3.yohototo.top
+  sni: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- type: vless
+  name: '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  server: 153.56.230.6
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 0592efg.us8.h1clayd.click
+  sni: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: edge
+  reality-opts:
+    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+    short-id: bd8f712209a9c283
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 99f2107b03f8
+- type: vless
+  name: '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  server: 8.35.211.73
+  port: 2087
+  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
+  udp: true
+  tls: true
+  servername: d39333476.pages.dev
+  sni: d39333476.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /resource
+    headers:
+      Host: d39333476.pages.dev
+- type: vless
+  name: '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  server: 89.40.0.183
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  sni: bdc5a0t.lt3.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+- type: vless
+  name: '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  server: denizafzar.ir
+  port: 2087
+  uuid: 50414e45-4c5f-5a45-5553-e5e81d100220
+  udp: true
+  tls: true
+  servername: g6zw28emu0as.pages.dev
+  sni: g6zw28emu0as.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/e5e81d100220
+    headers:
+      Host: g6zw28emu0as.pages.dev
+- name: '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 2083
+  server: 104.17.167.185
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp21.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.71 Safari/537.36
+    path: /fp=chrome
+  xudp: true
+  packet-encoding: xudp
+  servername: vp21.cc.cd
+- name: '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: 172.67.152.183
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+  sub_tag: C002-260622
+  tls: true
+  type: vless
+  udp: true
+  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  ws-opts:
+    headers:
+      Host: ''
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/40.0.2214.115 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
+- name: '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.18.47.161
+  sub_tag: C002-260622
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: ahmad99hoseini.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/31.0.1650.57 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: ahmad99hoseini.pages.dev
+- name: '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.21.80.180
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  password: None
+  port: 9443
+  server: 84.17.50.129
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  client-fingerprint: random
+  network: ws
+  port: 8443
+  server: 172.64.146.66
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 767b6340-96dc-4aa0-8013-a8af7513d920
+  ws-opts:
+    headers:
+      Host: c7dabe95.proxy-978.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: c7dabe95.proxy-978.pages.dev
+- name: '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  password: None
+  port: 443
+  server: 87.120.103.226
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 52014
+  server: 57.129.130.57
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: b30c54d5-315f-428c-80d0-83b4f423abb2
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/59.0.3071.115 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+  packet-encoding: xudp
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+- name: '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  port: 443
+  server: 193.35.104.196
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: substack.com
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
+  ws-opts:
+    headers:
+      Host: wallweb-4ez.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: wallweb-4ez.pages.dev
+- type: vmess
+  name: '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- type: vmess
+  name: '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - DIRECT
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+- name: ♻️ 自动选择
+  type: url-test
+  proxies:
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🌍 国外媒体
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🎯 全球直连
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+- name: 📲 电报信息
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - 🎯 全球直连
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+- name: Ⓜ️ 微软服务
+  type: select
+  proxies:
+  - 🎯 全球直连
+  - 🚀 节点选择
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+- name: 🍎 苹果服务
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - 🎯 全球直连
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+- name: 🎯 全球直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+  - ♻️ 自动选择
+- name: 🛑 全球拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🍃 应用净化
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - 🎯 全球直连
+  - ♻️ 自动选择
+  - '[测速失败] ❓未知丨yoyapai.com (57)'
+  - '[0.06 Mbps] DE德国(mibei77.com 米贝节点分享) (2)'
+  - '[4.31 Mbps] DE德国(mibei77.com 米贝节点分享) (8)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (9)'
+  - '[8.27 Mbps] US美国(mibei77.com 米贝节点分享) (40)'
+  - '[21.48 Mbps] US美国(mibei77.com 米贝节点分享) (41)'
+  - '[测速失败] 🇫🇷FR_18|816KB/s|M003-260806 [2219e189b54f]'
+  - '[1.60 Mbps] 🇺🇸US_15|253KB/s|B007-260618 [455bde16f1b2]'
+  - '[测速失败] 🇫🇷FR_23|233KB/s|C002-260622 [55d9debcf4b8]'
+  - '[测速失败] 🇫🇷FR_10|1.9MB/s|C002-260622 [561a35d488c4]'
+  - '[0.32 Mbps] ❓Other_19|68KB/s|M003-260806 [5dfcac275bb8]'
+  - '[测速失败] 🇬🇧GB_1|441KB/s|P002-260618 [62743adcb6d2]'
+  - '[62.42 Mbps] 🇫🇷FR_25|274KB/s|M003-260806 [7a12a6209566]'
+  - '[测速失败] 🇦🇱AL_1|297KB/s|P002-260618 [94b592c34383]'
+  - '[4.56 Mbps] 🇬🇧GB_3|331KB/s|M003-260806 [9f25a614f904]'
+  - '[5.25 Mbps] 🇨🇿CZ_1|402KB/s|R002-260618 [dea96bfbdd9e]'
+  - '[测速失败] 🇫🇷FR_29|768KB/s|B007-260618 [f67ec56200dc]'
+  - '[54.89 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[28.30 Mbps] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+rule-providers:
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+    path: ./rules/LocalAreaNetwork.list
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+    path: ./rules/BanAD.list
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+    path: ./rules/BanProgramAD.list
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+    path: ./rules/GoogleCN.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
+    path: ./rules/SteamCN.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
+    path: ./rules/Microsoft.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
+    path: ./rules/Apple.list
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+    path: ./rules/ProxyMedia.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
+    path: ./rules/Telegram.list
+    interval: 86400
+  ProxyLite:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list
+    path: ./rules/ProxyLite.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+    path: ./rules/ChinaDomain.list
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+    path: ./rules/ChinaCompanyIp.list
+    interval: 86400
+rules:
+- DOMAIN-SUFFIX,nodebuf.com,🚀 节点选择
+- RULE-SET,LocalAreaNetwork,🎯 全球直连
+- RULE-SET,BanAD,🛑 全球拦截
+- RULE-SET,BanProgramAD,🍃 应用净化
+- RULE-SET,GoogleCN,🎯 全球直连
+- RULE-SET,SteamCN,🎯 全球直连
+- RULE-SET,Microsoft,Ⓜ️ 微软服务
+- RULE-SET,Apple,🍎 苹果服务
+- RULE-SET,ProxyMedia,🌍 国外媒体
+- RULE-SET,Telegram,📲 电报信息
+- RULE-SET,ProxyLite,🚀 节点选择
+- RULE-SET,ChinaDomain,🎯 全球直连
+- RULE-SET,ChinaCompanyIp,🎯 全球直连
+- GEOIP,CN,🎯 全球直连
+- MATCH,🐟 漏网之鱼
