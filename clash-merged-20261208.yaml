@@ -1,17 +1,17 @@
 # Clash Meta / Mihomo merged config
-# Generated at: 2026-12-07 07:51
-# Date: 2026-12-07
+# Generated at: 2026-12-08 10:48
+# Date: 2026-12-08
 # Source: public node subscriptions 0-4
 # Loaded sources: 0, 1, 2, 3
 # Skipped sources: 4
-# [0] original 256, added 191, duplicate 65
-# [1] original 146, added 115, duplicate 31
-# [2] original 61, added 61, duplicate 0
+# [0] original 259, added 193, duplicate 66
+# [1] original 159, added 123, duplicate 36
+# [2] original 74, added 74, duplicate 0
 # [3] original 11, added 11, duplicate 0
-# Total proxies: 2
-# Availability tested at: 2026-12-07 15:51 CST
+# Total proxies: 4
+# Availability tested at: 2026-12-08 18:48 CST
 # Availability test URL: https://cp.cloudflare.com/generate_204
-# Availability result: 2/378 passed (361 testable)
+# Availability result: 4/401 passed (383 testable)
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -52,25 +52,51 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- type: vmess
-  name: '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  server: 172.67.190.164
+- type: vless
+  name: '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  server: c2a3fcg.de27.hopnode.icu
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
   tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
+  servername: c2a3fcg.de27.hopnode.icu
+  sni: c2a3fcg.de27.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- name: '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  password: None
+  port: 8081
+  server: 31.32.19.111
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
   network: ws
+  port: 8080
+  server: 104.20.6.134
+  sub_tag: A004-260618
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   ws-opts:
-    path: /hls/cctv5phd.m3u8
     headers:
-      Host: guanwang.awsno.com
+      Host: free.nadun.store
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
 - type: vmess
-  name: '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
-  server: 104.18.42.163
+  name: '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
+  server: 188.114.99.137
   port: 443
   uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
   cipher: auto
@@ -90,13 +116,17 @@ proxy-groups:
   proxies:
   - ♻️ 自动选择
   - DIRECT
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
 - name: ♻️ 自动选择
   type: url-test
   proxies:
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -106,29 +136,37 @@ proxy-groups:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
 - name: 📲 电报信息
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🚀 节点选择
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -151,8 +189,10 @@ proxy-groups:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - '[17.93 Mbps] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[13.03 Mbps] 🇺🇸_US_美国_IPV4 (3)'
+  - '[1.77 Mbps] 塞舌尔(mibei77.com 米贝节点分享)'
+  - '[8.78 Mbps] ❓Other_1|89KB/s|K001-260618 [af44a4a293e5]'
+  - '[测速失败] ❓Other_20|263KB/s|A004-260618 [e942b1a75a61]'
+  - '[测速失败] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
 rule-providers:
   LocalAreaNetwork:
     type: http
