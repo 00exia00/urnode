@@ -124,7 +124,6 @@
       "outbounds": [
         "auto",
         "direct",
-        "🇩🇪_DE_德国_IPV4",
         "🇺🇸_US_美国_IPV4",
         "🇺🇸_US_美国_IPV4 (2)",
         "🇹🇼_TW_台湾_IPV4",
@@ -371,14 +370,14 @@
       "tag": "Singapore",
       "type": "selector",
       "outbounds": [
-        "🇩🇪_DE_德国_IPV4"
+        "🇺🇸_US_美国_IPV4"
       ]
     },
     {
       "tag": "Japan",
       "type": "selector",
       "outbounds": [
-        "🇩🇪_DE_德国_IPV4"
+        "🇺🇸_US_美国_IPV4"
       ]
     },
     {
@@ -402,7 +401,6 @@
       "tag": "Others",
       "type": "selector",
       "outbounds": [
-        "🇩🇪_DE_德国_IPV4",
         "🇫🇷_FR_法国_IPV4",
         "@DeltaKroneckerGithub_3021_IPV4",
         "🇮🇹_IT_意大利_IPV4",
@@ -418,7 +416,6 @@
       "tag": "auto",
       "type": "urltest",
       "outbounds": [
-        "🇩🇪_DE_德国_IPV4",
         "🇺🇸_US_美国_IPV4",
         "🇺🇸_US_美国_IPV4 (2)",
         "🇹🇼_TW_台湾_IPV4",
@@ -451,14 +448,6 @@
     {
       "type": "direct",
       "tag": "direct"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪_DE_德国_IPV4",
-      "server": "47.254.143.169",
-      "server_port": 443,
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-      "method": "2022-blake3-chacha20-poly1305"
     },
     {
       "type": "vless",
