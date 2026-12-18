@@ -124,16 +124,17 @@
       "outbounds": [
         "auto",
         "direct",
+        "🇺🇦_UA_乌克兰_IPV4",
         "🇺🇸_US_美国_IPV4",
-        "🇺🇸_US_美国_IPV4 (2)",
+        "🇸🇬_SG_新加坡_IPV4",
         "🇯🇵_JP_日本_IPV4",
+        "🇺🇸_US_美国_IPV4 (2)",
         "🇺🇸_US_美国_IPV4 (3)",
         "🇹🇼_TW_台湾_IPV4",
         "🇭🇰_HK_香港_IPV4",
-        "🇹🇼_TW_台湾_IPV4 (2)",
         "🇭🇰_HK_香港_IPV4 (2)",
-        "🇺🇸_US_美国_IPV4 (6)",
-        "🇺🇸_US_美国_IPV4 (7)",
+        "🇺🇸_US_美国_IPV4 (4)",
+        "🇺🇸_US_美国_IPV4 (5)",
         "🇺🇸 机场推荐:dafei.de 美国 89_IPV4",
         "🇺🇸 机场推荐:dafei.de 美国 15_IPV4",
         "🇮🇹_IT_意大利_IPV4",
@@ -357,15 +358,14 @@
       "tag": "TaiWan",
       "type": "selector",
       "outbounds": [
-        "🇹🇼_TW_台湾_IPV4",
-        "🇹🇼_TW_台湾_IPV4 (2)"
+        "🇹🇼_TW_台湾_IPV4"
       ]
     },
     {
       "tag": "Singapore",
       "type": "selector",
       "outbounds": [
-        "🇺🇸_US_美国_IPV4"
+        "🇸🇬_SG_新加坡_IPV4"
       ]
     },
     {
@@ -382,8 +382,8 @@
         "🇺🇸_US_美国_IPV4",
         "🇺🇸_US_美国_IPV4 (2)",
         "🇺🇸_US_美国_IPV4 (3)",
-        "🇺🇸_US_美国_IPV4 (6)",
-        "🇺🇸_US_美国_IPV4 (7)",
+        "🇺🇸_US_美国_IPV4 (4)",
+        "🇺🇸_US_美国_IPV4 (5)",
         "🇺🇸 机场推荐:dafei.de 美国 89_IPV4",
         "🇺🇸 机场推荐:dafei.de 美国 15_IPV4"
       ]
@@ -392,6 +392,7 @@
       "tag": "Others",
       "type": "selector",
       "outbounds": [
+        "🇺🇦_UA_乌克兰_IPV4",
         "🇮🇹_IT_意大利_IPV4",
         "🇮🇹_IT_意大利_IPV4 (2)",
         "🇮🇹_IT_意大利_IPV4 (3)",
@@ -406,16 +407,17 @@
       "tag": "auto",
       "type": "urltest",
       "outbounds": [
+        "🇺🇦_UA_乌克兰_IPV4",
         "🇺🇸_US_美国_IPV4",
-        "🇺🇸_US_美国_IPV4 (2)",
+        "🇸🇬_SG_新加坡_IPV4",
         "🇯🇵_JP_日本_IPV4",
+        "🇺🇸_US_美国_IPV4 (2)",
         "🇺🇸_US_美国_IPV4 (3)",
         "🇹🇼_TW_台湾_IPV4",
         "🇭🇰_HK_香港_IPV4",
-        "🇹🇼_TW_台湾_IPV4 (2)",
         "🇭🇰_HK_香港_IPV4 (2)",
-        "🇺🇸_US_美国_IPV4 (6)",
-        "🇺🇸_US_美国_IPV4 (7)",
+        "🇺🇸_US_美国_IPV4 (4)",
+        "🇺🇸_US_美国_IPV4 (5)",
         "🇺🇸 机场推荐:dafei.de 美国 89_IPV4",
         "🇺🇸 机场推荐:dafei.de 美国 15_IPV4",
         "🇮🇹_IT_意大利_IPV4",
@@ -436,6 +438,29 @@
       "tag": "direct"
     },
     {
+      "type": "vless",
+      "tag": "🇺🇦_UA_乌克兰_IPV4",
+      "server": "91.196.163.185",
+      "server_port": 443,
+      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk1.connectsuite.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/cdn-cgi/ws",
+        "headers": {
+          "Host": "uk1.connectsuite.org"
+        }
+      }
+    },
+    {
       "type": "hysteria",
       "tag": "🇺🇸_US_美国_IPV4",
       "server": "204.202.24.20",
@@ -453,31 +478,15 @@
       "down_mbps": 100
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸_US_美国_IPV4 (2)",
-      "server": "172.233.129.172",
-      "server_port": 443,
-      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
+      "type": "anytls",
+      "tag": "🇸🇬_SG_新加坡_IPV4",
+      "server": "vv.woyaosongwaimai.top",
+      "server_port": 55005,
+      "password": "1366755a-391c-4625-a12b-4237a6e5a5a2",
       "tls": {
         "enabled": true,
-        "server_name": "itunes.apple.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4",
-          "short_id": "5818adc3"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
+        "server_name": "tw2.jueduibupao.top",
+        "insecure": true
       }
     },
     {
@@ -510,7 +519,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸_US_美国_IPV4 (3)",
+      "tag": "🇺🇸_US_美国_IPV4 (2)",
       "server": "172.235.32.253",
       "server_port": 443,
       "uuid": "62fe4c8e-2620-478c-9c39-3d4e12848ff4",
@@ -535,6 +544,23 @@
           "Host": "itunes.apple.com"
         }
       }
+    },
+    {
+      "type": "hysteria",
+      "tag": "🇺🇸_US_美国_IPV4 (3)",
+      "server": "137.175.82.42",
+      "server_port": 20022,
+      "auth_str": "dongtaiwang.com",
+      "tls": {
+        "enabled": true,
+        "server_name": "bing.com",
+        "insecure": true,
+        "alpn": [
+          "h3"
+        ]
+      },
+      "up_mbps": 20,
+      "down_mbps": 20
     },
     {
       "type": "anytls",
@@ -570,18 +596,6 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼_TW_台湾_IPV4 (2)",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "server_port": 443,
-      "password": "2902c46c8493",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
       "tag": "🇭🇰_HK_香港_IPV4 (2)",
       "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
@@ -594,9 +608,9 @@
     },
     {
       "type": "hysteria",
-      "tag": "🇺🇸_US_美国_IPV4 (6)",
-      "server": "38.6.222.132",
-      "server_port": 11008,
+      "tag": "🇺🇸_US_美国_IPV4 (4)",
+      "server": "137.175.82.41",
+      "server_port": 20022,
       "auth_str": "dongtaiwang.com",
       "tls": {
         "enabled": true,
@@ -611,7 +625,7 @@
     },
     {
       "type": "hysteria",
-      "tag": "🇺🇸_US_美国_IPV4 (7)",
+      "tag": "🇺🇸_US_美国_IPV4 (5)",
       "server": "38.6.222.131",
       "server_port": 11008,
       "auth_str": "dongtaiwang.com",
