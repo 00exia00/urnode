@@ -1,0 +1,4846 @@
+# Clash Meta / Mihomo merged config
+# Generated at: 2027-01-02 05:53
+# Date: 2027-01-02
+# Source: public node subscriptions 0-4
+# Loaded sources: 0, 1, 2, 3
+# Skipped sources: 4
+# [0] original 397, added 307, duplicate 90
+# [1] original 100, added 71, duplicate 29
+# [2] original 4405, added 4405, duplicate 0
+# [3] original 91, added 14, duplicate 77
+# Total proxies: 238
+# Availability tested at: 2027-01-02 13:53 CST
+# Availability test URL: https://cp.cloudflare.com/generate_204
+# Availability result: 238/4797 passed (4771 testable)
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  prefer-h3: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+  - localhost
+  - +.localhost
+  - +.lan
+  - +.local
+  - +.home.arpa
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://223.6.6.6/dns-query#DIRECT
+  proxy-server-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://223.6.6.6/dns-query#DIRECT
+  direct-nameserver:
+  - https://223.5.5.5/dns-query#DIRECT
+  - https://doh.pub/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    geosite:cn:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://doh.pub/dns-query#DIRECT
+  nameserver:
+  - https://1.1.1.1/dns-query
+  - https://1.0.0.1/dns-query
+proxies:
+- type: vless
+  name: '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  server: 177.202.71.170
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: plcdn-a1.msemse.ru
+  sni: plcdn-a1.msemse.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+- type: vless
+  name: '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  server: 177.202.71.170
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: plcdn-a1.msemse.ru
+  sni: plcdn-a1.msemse.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+- type: ss
+  name: '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  server: 202.50.253.81
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vmess
+  name: '[38.64 Mbps] 🇺🇸US美国 (3)'
+  server: 76.9.109.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vless
+  name: '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  sni: 6eceedt.tr2.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+- type: vmess
+  name: '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  server: 151.242.31.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vless
+  name: '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  server: cdn.playremote.stream
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  servername: cdn.playremote.stream
+  sni: cdn.playremote.stream
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
+- type: vless
+  name: '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  server: 199.19.77.70
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  sni: da1c91t.es2.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+- type: vless
+  name: '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  server: news.zoom.us
+  port: 2096
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  udp: true
+  tls: true
+  servername: specialforces.asia
+  sni: specialforces.asia
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: specialforces.asia
+- type: vless
+  name: '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  server: starling.antiviruses.cc
+  port: 443
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: starling.antiviruses.cc
+  sni: starling.antiviruses.cc
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
+    short-id: 5483a67ef2a63f1a
+- type: vless
+  name: '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  server: 82.148.239.211
+  port: 443
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  udp: true
+  tls: true
+  servername: de10-ru.node.aleque-cdn.net
+  sni: de10-ru.node.aleque-cdn.net
+  skip-cert-verify: false
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /entry/aleque/de10
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+- type: vless
+  name: '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  server: 91.132.190.191
+  port: 443
+  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.wildberries.ru
+  sni: www.wildberries.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
+    short-id: 793396d68d218397
+- name: '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 151.242.31.125
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 139.64.164.90
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.107.226.133
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.87
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 216.122.186.42
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.243
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.21
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.90
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 173.232.182.33
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+- name: '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 188.208.48.8
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.111
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 40.27.216.6
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.225
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 176.126.194.6
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.140.160
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.42
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: 23.162.200.198
+- name: '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.225
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.21.80.180
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.61.162
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.64.138.103
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.82.61.108
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: /?telegram---npv_ir---npv_ir---npv_ir---npv_ir---npv_ir---npv_ir---npv_ir
+- name: '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 38.128.66.70
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 45.43.192.17
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 172.99.190.225
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 178.93.212.224
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.93.212.107
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.51.18
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.158
+  skip-cert-verify: true
+  sub_tag: B006-260618
+  type: socks5
+  username: DJy1T0dt
+  udp: true
+- name: '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 38.114.120.97
+  skip-cert-verify: false
+  sub_tag: A001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  skip-cert-verify: true
+  sub_tag: B007-260618
+  type: socks5
+  username: JzufiJ62
+  udp: true
+- name: '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.18.37.116
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+- name: '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.100.50
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.110.1.100
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.15
+  sub_tag: C001-260618
+  type: ss
+  udp: true
+- name: '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 76.9.109.33
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  client-fingerprint: qq
+  network: ws
+  port: 2087
+  server: fu.baiproxy.us.ci
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
+  ws-opts:
+    headers:
+      Host: fu.baiproxy.us.ci
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: fu.baiproxy.us.ci
+- name: '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 68.67.199.33
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.49.117
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 94.247.142.1
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: bfbcca95-0a46-458b-8544-278c14f28cfc
+  ws-opts:
+    headers:
+      Host: CdErmP372e9sb.KqBI5003cA.WorKers.DEv
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0; MYA-L22 Build/HUAWEIMYA-L22) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: CdErmP372e9sb.KqBI5003cA.WorKers.DEv
+- name: '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.155.57.51
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.17.136.198
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 176.126.194.42
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+- name: '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.155.131.72
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.153
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 216.122.186.42
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: leviko-it3032.shopingggg.ir
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  port: 443
+  server: 149.22.88.65
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.49.108
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.194
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  password: ''
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 76.9.109.15
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  password: ''
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 172.67.187.145
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sni: 138.199.35.197
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sni: 138.199.35.196
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  alpn:
+  - http/1.1
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.17.0.1
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /QQqun-737805443
+  network: http
+  port: 1288
+  server: 107.175.76.215
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
+  xudp: true
+  packet-encoding: xudp
+- name: '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  port: 443
+  server: 68.235.56.59
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.27.0.1
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  password: ''
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+- name: '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 178.93.212.107
+  skip-cert-verify: false
+  sub_tag: R002-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: saas.sin.fan
+  sub_tag: B006-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: ba4236db-a072-40ce-b72f-bdd5a226bc5a
+  ws-opts:
+    headers:
+      Host: 747c4c2c.vwcc.ccwu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: 747c4c2c.vwcc.ccwu.cc
+- name: '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 188.114.99.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: ba4236db-a072-40ce-b72f-bdd5a226bc5a
+  ws-opts:
+    headers:
+      Host: 747c4c2c.vwcc.ccwu.cc
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3 (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: 747c4c2c.vwcc.ccwu.cc
+- name: '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  password: None
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  password: None
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sni: 138.199.35.217
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.149
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  password: None
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  password: ''
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 172.64.229.21
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sni: 138.199.35.202
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  password: None
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  skip-cert-verify: true
+  sub_tag: B006-260618
+  type: socks5
+  username: x0dM1dTw
+  udp: true
+- name: '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  password: None
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  password: ''
+  port: 443
+  server: 3.224.225.34
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  password: None
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.68
+  sub_tag: R002-260618
+  type: socks5
+  username: DJy1T0dt
+  udp: true
+- name: '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.17.135.117
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 1270
+  server: 178.93.212.224
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  password: None
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sni: 138.199.35.209
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  password: None
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.17.136.198
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  password: None
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sni: 23.133.176.14
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  password: None
+  port: 9002
+  server: 138.199.35.197
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 173.232.182.33
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sni: 138.199.35.198
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 45.43.192.17
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.21.7.133
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+- name: '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
+  ws-opts:
+    headers:
+      Host: fu.baiproxy.us.ci
+      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/46.0.2490.71 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: fu.baiproxy.us.ci
+- name: '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 173.232.182.33
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  password: None
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sni: 138.199.35.206
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 176.126.194.42
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  alpn:
+  - http/1.1
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.18.0.1
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+- name: '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 76.9.109.15
+  skip-cert-verify: false
+  sub_tag: Q001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  password: None
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  password: None
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  skip-cert-verify: true
+  sni: 162.243.146.243
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+- name: '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  password: sZnD8GTz
+  port: 42000
+  server: 144.225.47.106
+  sub_tag: R002-260618
+  type: socks5
+  username: DJy1T0dt
+  udp: true
+- name: '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  password: None
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: /?telegram---@pirozi_argap---@pirozi_argap---@pirozi_argap---@pirozi_argap
+- name: '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 443
+  server: 188.114.99.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: d37de7be-856f-42f4-878c-2690d6a1de89
+  ws-opts:
+    headers:
+      Host: 21646cee.kendo.ccwu.cc
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
+  packet-encoding: xudp
+  servername: 21646cee.kendo.ccwu.cc
+- name: '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 188.208.48.8
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.21.0.1
+  skip-cert-verify: false
+  sub_tag: B006-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+- name: '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  password: ''
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.16.0.1
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+- name: '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 176.126.194.6
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.17.135.117
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 178.93.212.224
+  sub_tag: R002-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 45.131.5.138
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+  ws-opts:
+    headers:
+      Host: kczb1ve1uaws.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /stream/PANEL_ZEUS/434c6579f1c8
+  xudp: true
+  packet-encoding: xudp
+  servername: kczb1ve1uaws.pages.dev
+- name: '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+- name: '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+- name: '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: cf.0sm.com
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.217
+  skip-cert-verify: true
+  sni: 138.199.35.217
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  password: None
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.110
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  client-fingerprint: chrome
+  encryption: none
+  network: xhttp
+  port: 443
+  server: 185.132.55.139
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
+  xhttp-opts:
+    headers:
+      Accept: application/vnd.api+json,+application/json,+text/plain,+*/*
+      Accept-Language: ru-RU,ru;q=0.9,en-US;q=0.8,en;q=0.7
+      Cache-Control: no-cache
+      Pragma: no-cache
+    host: 185.132.55.139
+    mode: packet-up
+    path: /api/v4/media/session/poll
+    reuse-settings:
+      c-max-reuse-times: 128-256
+      h-keep-alive-period: 30
+      h-max-request-times: 600-1000
+      h-max-reusable-secs: 1800-3600
+      max-concurrency: 8-16
+      max-connections: '0'
+    seq-key: offset
+    seq-placement: query
+    session-key: media_sid
+    session-placement: path
+    uplink-data-key: X-Playback-Token
+    uplink-data-placement: header
+    uplink-http-method: GET
+    x-padding-bytes: 48-320
+    x-padding-key: q
+    x-padding-method: tokenish
+    x-padding-obfs-mode: true
+    x-padding-placement: query
+  xudp: true
+  packet-encoding: xudp
+  servername: 185.132.55.139
+- name: '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  password: None
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 68.67.199.33
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  client-fingerprint: qq
+  network: ws
+  port: 2087
+  server: fu.baiproxy.us.ci
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
+  ws-opts:
+    headers:
+      Host: fu.baiproxy.us.ci
+      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/49.0.2623.112 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: fu.baiproxy.us.ci
+- name: '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  port: 9002
+  server: 138.199.35.220
+  skip-cert-verify: true
+  sni: 138.199.35.220
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  password: None
+  port: 9002
+  server: 138.199.35.207
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  alpn:
+  - http/1.1
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.16.0.1
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 178.93.212.107
+  sub_tag: R002-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 11371
+  server: 173.232.182.33
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 173.232.182.33
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  port: 443
+  server: 142.44.210.129
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: none
+  network: ws
+  port: 443
+  server: 188.114.99.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: f65b5a08-089d-4b82-b8c1-bb7e613d13ee
+  ws-opts:
+    headers:
+      Host: us.koude.win
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /warp
+  xudp: true
+  packet-encoding: xudp
+  servername: us.koude.win
+- name: '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 2087
+  server: 104.21.1.150
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55d9ec38-1b8a-454b-981a-6acfe8f56d8c
+  ws-opts:
+    headers:
+      Host: fu.baiproxy.us.ci
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: fu.baiproxy.us.ci
+- name: '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: guanwang.awsno.com
+- name: '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 76.9.109.15
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: cf.0sm.com
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: cf.0sm.com
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 76.9.109.33
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  alpn:
+  - http/1.1
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.16.0.1
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  password: None
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: avgobeat.org
+- name: '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  cipher: chacha20-ietf-poly1305
+  password: bAXUAxdMDugtgSGpm2JAzD
+  port: 21853
+  server: 213.109.147.121
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: cf.877771.xyz
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sni: 138.199.35.214
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: mlkem768x25519plus.native.0rtt.LwKhz4TCnv9sz8Rwkf8MP7dn9SQVb7MYNIWF9QcCsAc
+  network: xhttp
+  port: 443
+  server: 188.114.99.0
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9e92e24-c983-4e6d-9b9f-f36fc8d29ee7
+  xhttp-opts:
+    host: usir.vgs.net.tr
+    mode: auto
+    path: /requestdatasources
+    x-padding-bytes: 100-1000
+  xudp: true
+  packet-encoding: xudp
+  servername: usir.vgs.net.tr
+- name: '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.173.217.120
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  port: 9002
+  server: 138.199.35.215
+  skip-cert-verify: true
+  sni: 138.199.35.215
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  password: ''
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 178.93.212.224
+  skip-cert-verify: false
+  sub_tag: R002-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  alterId: 0
+  cipher: auto
+  port: 1270
+  server: 188.208.48.8
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+- name: '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  password: None
+  port: 9002
+  server: 138.199.35.210
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 172.67.187.145
+  skip-cert-verify: false
+  sub_tag: K001-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+- name: '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  alterId: 0
+  cipher: auto
+  network: raw
+  port: 1270
+  server: 178.93.212.107
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- name: '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  password: None
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  alpn:
+  - http/1.1
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.18.0.1
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    max-early-data: 2048
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+- name: '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  port: 9002
+  server: 138.199.35.208
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.200
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  password: ''
+  port: 443
+  server: 104.168.83.114
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: www.npmjs.com
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.21.7.133
+  skip-cert-verify: false
+  sub_tag: B004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  port: 9002
+  server: 138.199.35.195
+  skip-cert-verify: true
+  sni: 138.199.35.195
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  port: 443
+  server: 104.21.19.28
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3e2bbfcd-a54e-469b-8f48-94b56e5a70a6
+  ws-opts:
+    headers:
+      Host: msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4 Build/NRD90M) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /01b6fe8d1179dfdf
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+  xudp: true
+  packet-encoding: xudp
+  servername: msg-queue-149b8c-gw.monitor-hub-d73f45.workers.dev
+- name: '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  password: ''
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  password: ''
+  port: 443
+  server: 64.98.50.100
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  password: 'null'
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  port: 9002
+  server: 138.199.35.205
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  client-fingerprint: chrome
+  network: ws
+  port: 10038
+  server: 199.237.101.119
+  sub_tag: B004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc427bea-8cf1-4831-9879-79055c9cd743
+  ws-opts:
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/36.0.1985.125 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+  packet-encoding: xudp
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+  packet-encoding: xudp
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+- name: '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 443
+  server: 104.17.134.117
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  network: ws
+  port: 80
+  server: 104.21.7.133
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+  packet-encoding: xudp
+  servername: vmess.lbw666.dpdns.org
+- name: '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 162.243.146.243
+  sni: a2f392f3.acsnet.co
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: testuser1
+  udp: true
+- name: '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  password: None
+  port: 9002
+  server: 138.199.35.209
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 176.126.194.42
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  network: tcp
+  servername: xmfhlpy.com
+- name: '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.161
+  skip-cert-verify: true
+  sub_tag: B006-260618
+  type: socks5
+  username: Tek2x6av
+  udp: true
+- name: '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 40.27.216.6
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- type: vless
+  name: '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  server: 216.24.57.15
+  port: 443
+  uuid: 2ee0d2aa-867e-a77e-9538-2edfc0b242aa
+  udp: true
+  tls: true
+  servername: four04-rd37.onrender.com
+  sni: four04-rd37.onrender.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws/2ee0d2aa-867e-a77e-9538-2edfc0b242aafp=firefoxfp=chrome
+    headers:
+      Host: four04-rd37.onrender.com
+- type: vless
+  name: '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  server: 157.22.192.234
+  port: 443
+  uuid: d96d4e3a-a2ff-4f63-979e-632b79d16fcb
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.lamoda.ru
+  sni: www.lamoda.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg
+    short-id: 14b06766e0c1d3b2
+- type: vless
+  name: '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+  server: 157.22.192.233
+  port: 443
+  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.wildberries.ru
+  sni: www.wildberries.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
+    short-id: 843f1527bf032568
+proxy-groups:
+- name: 🚀 节点选择
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - DIRECT
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+- name: ♻️ 自动选择
+  type: url-test
+  proxies:
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: 🌍 国外媒体
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - ♻️ 自动选择
+  - 🎯 全球直连
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+- name: 📲 电报信息
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - 🎯 全球直连
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+- name: Ⓜ️ 微软服务
+  type: select
+  proxies:
+  - 🎯 全球直连
+  - 🚀 节点选择
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+- name: 🍎 苹果服务
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - 🎯 全球直连
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+- name: 🎯 全球直连
+  type: select
+  proxies:
+  - DIRECT
+  - 🚀 节点选择
+  - ♻️ 自动选择
+- name: 🛑 全球拦截
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🍃 应用净化
+  type: select
+  proxies:
+  - REJECT
+  - DIRECT
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 🚀 节点选择
+  - 🎯 全球直连
+  - ♻️ 自动选择
+  - '[3.78 Mbps] ❓未知丨yoyapai.com (12)'
+  - '[3.63 Mbps] ❓未知丨yoyapai.com (13)'
+  - '[15.41 Mbps] 🇮🇹IT意大利丨yoyapai.com (2)'
+  - '[11.76 Mbps] ❓未知丨yoyapai.com (37)'
+  - '[38.64 Mbps] 🇺🇸US美国 (3)'
+  - '[0.64 Mbps] ❓未知丨yoyapai.com (92)'
+  - '[18.01 Mbps] 🇩🇪DE德国 (4)'
+  - '[8.45 Mbps] ❓未知丨yoyapai.com (111)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (3)'
+  - '[测速失败] US美国(mibei77.com 米贝节点分享) (35)'
+  - '[8.68 Mbps] RU俄罗斯(mibei77.com 米贝节点分享)'
+  - '[2.86 Mbps] RU俄罗斯(mibei77.com 米贝节点分享) (3)'
+  - '[10.26 Mbps] DE德国(mibei77.com 米贝节点分享) (16)'
+  - '[16.19 Mbps] 🇩🇪DE_111|514KB/s|C001-260618 [003e1e5613e7]'
+  - '[41.06 Mbps] 🇺🇸US_290|1.6MB/s|A004-260618 [00498b6fe210]'
+  - '[97.28 Mbps] 🇺🇸US_1362|1.1MB/s|A004-260618 [0084ed338d53]'
+  - '[52.93 Mbps] 🇺🇸US_2311|1.2MB/s|M003-260806 [01496dffa712]'
+  - '[39.88 Mbps] 🇺🇸US_264|1.1MB/s|A004-260618 [018ad9b70ff7]'
+  - '[40.69 Mbps] 🇺🇸US_819|1.4MB/s|M003-260806 [01c7bc7e7523]'
+  - '[25.37 Mbps] 🇺🇸US_2335|1.3MB/s|A004-260618 [0262f985130f]'
+  - '[18.29 Mbps] 🇩🇪DE_87|556KB/s|M003-260806 [02f561024cad]'
+  - '[32.60 Mbps] 🇺🇸US_1282|1.1MB/s|P002-260618 [03ae734160f6]'
+  - '[测速失败] 🇺🇸US_3229|515KB/s|R002-260618 [03d2978930c1]'
+  - '[120.70 Mbps] 🇺🇸US_1963|1022KB/s|A001-260618 [04a870f0b686]'
+  - '[4.59 Mbps] 🇫🇷FR_29|564KB/s|M003-260806 [051b7f9fb1c5]'
+  - '[59.34 Mbps] 🇺🇸US_612|1.1MB/s|A004-260618 [05cc568508ab]'
+  - '[17.73 Mbps] 🇩🇪DE_56|549KB/s|B007-260618 [0620e056a84c]'
+  - '[21.14 Mbps] 🇺🇸US_839|2.4MB/s|A004-260618 [06f9c3211cac]'
+  - '[45.66 Mbps] 🇺🇸US_525|1.1MB/s|B007-260618 [07a7e158f2f2]'
+  - '[20.68 Mbps] 🇬🇧GB_109|624KB/s|M003-260806 [0820777213ba]'
+  - '[测速失败] 🇨🇦CA_3|1.1MB/s|M003-260806 [087d6afd8947]'
+  - '[76.18 Mbps] 🇺🇸US_647|951KB/s|A004-260618 [08a4f16b98ab]'
+  - '[5.05 Mbps] 🇺🇸US_3024|888KB/s|K001-260618 [08de7b79adcc]'
+  - '[测速失败] 🇺🇸US_1095|897KB/s|M003-260806 [092ad4dc4084]'
+  - '[6.09 Mbps] 🇺🇸US_3086|1.3MB/s|A004-260618 [095e3053ea97]'
+  - '[21.18 Mbps] 🇬🇧GB_39|615KB/s|M003-260806 [0a6e5a6e0411]'
+  - '[27.28 Mbps] 🇨🇦CA_177|1.1MB/s|A004-260618 [0a77c52aecf9]'
+  - '[60.40 Mbps] 🇺🇸US_3103|1.1MB/s|A004-260618 [0ab4a68d1c3d]'
+  - '[20.46 Mbps] 🇺🇸US_1516|5.2MB/s|K001-260618 [0ad7be86f486]'
+  - '[19.77 Mbps] 🇬🇧GB_138|545KB/s|M003-260806 [0b20150441ab]'
+  - '[56.53 Mbps] 🇨🇦CA_56|1.1MB/s|A004-260618 [0b679f38bfdc]'
+  - '[62.62 Mbps] 🇨🇦CA_127|1.0MB/s|A004-260618 [0bd0d759ba4b]'
+  - '[250.99 Mbps] 🇺🇸US_105|1.2MB/s|B007-260618 [0bfad75a3202]'
+  - '[8.72 Mbps] 🇲🇽MX_39|751KB/s|B006-260618 [0c355da7890b]'
+  - '[20.59 Mbps] 🇬🇧GB_151|523KB/s|A001-260618 [0c63e01e7dad]'
+  - '[41.72 Mbps] 🇺🇸US_952|831KB/s|B007-260618 [0ca2e846499b]'
+  - '[32.98 Mbps] 🇺🇸US_2029|1.4MB/s|Z001-260618 [0cc8f9dd6362]'
+  - '[测速失败] 🇺🇸US_3289|1.2MB/s|M003-260806 [0ceb7c12c00a]'
+  - '[68.07 Mbps] 🇺🇸US_674|1.1MB/s|A004-260618 [0d4690ace859]'
+  - '[51.55 Mbps] 🇺🇸US_945|1003KB/s|M003-260806 [0e210d0a406a]'
+  - '[20.58 Mbps] 🇬🇧GB_70|597KB/s|C001-260618 [0efc4a933e78]'
+  - '[35.86 Mbps] 🇺🇸US_2094|1.5MB/s|A004-260618 [0fcfba0baffa]'
+  - '[8.91 Mbps] 🇺🇸US_2461|1.1MB/s|B004-260618 [0fe18be25a0b]'
+  - '[29.05 Mbps] 🇺🇸US_305|1.4MB/s|A004-260618 [107eaf22160a]'
+  - '[157.26 Mbps] 🇺🇸US_1404|938KB/s|A004-260618 [10ef2276eb32]'
+  - '[14.26 Mbps] 🇺🇸US_3284|1.1MB/s|M003-260806 [110e6da75b24]'
+  - '[21.04 Mbps] 🇺🇸US_38|2.8MB/s|M003-260806 [112d3ee5d9f2]'
+  - '[测速失败] 🇺🇸US_3051|1.1MB/s|K001-260618 [1179c81c4151]'
+  - '[21.44 Mbps] 🇺🇸US_1290|1.8MB/s [1195d881822e]'
+  - '[19.25 Mbps] 🇳🇱NL_14|563KB/s|B007-260618 [1245ff815198]'
+  - '[41.41 Mbps] 🇺🇸US_1713|1.6MB/s|A004-260618 [12950cb94668]'
+  - '[38.18 Mbps] 🇺🇸US_321|1.3MB/s|A004-260618 [1350318558e9]'
+  - '[14.63 Mbps] 🇮🇹IT_28|527KB/s|B007-260618 [1351d0d33809]'
+  - '[测速失败] 🇺🇸US_2288|551KB/s|R002-260618 [13dede6e3b21]'
+  - '[18.42 Mbps] 🇺🇸US_2030|4.9MB/s|Z001-260618 [1483c623e93d]'
+  - '[测速失败] 🇺🇸US_662|1.2MB/s|A004-260618 [14a5bb4fdec3]'
+  - '[3.54 Mbps] 🇳🇱NL_62|528KB/s|B007-260618 [151849c74fed]'
+  - '[测速失败] 🇺🇸US_2215|520KB/s|K001-260618 [152a16eef107]'
+  - '[22.98 Mbps] 🇺🇸US_2035|2.6MB/s|Z001-260618 [1549ae772978]'
+  - '[18.93 Mbps] 🇺🇸US_2020|9.7MB/s|R002-260618 [1629a78ababd]'
+  - '[18.98 Mbps] 🇺🇸US_2013|5.5MB/s|K001-260618 [163cbd6d38fa]'
+  - '[36.21 Mbps] 🇺🇸US_1194|1.4MB/s|C001-260618 [16887e54ef9a]'
+  - '[18.94 Mbps] 🇺🇸US_106|8.8MB/s|R002-260618 [186ca94b5f4d]'
+  - '[11.87 Mbps] 🇺🇸US_3071|561KB/s|M003-260806 [1a8e5fe2d22a]'
+  - '[18.84 Mbps] 🇺🇸US_2021|8.2MB/s|R002-260618 [1ab120032e97]'
+  - '[18.30 Mbps] 🇺🇸US_150|7.8MB/s|R002-260618 [1c19c597dcef]'
+  - '[18.92 Mbps] 🇺🇸US_2012|8.5MB/s|K001-260618 [1d5559bfa00c]'
+  - '[测速失败] 🇺🇸US_3971|1.4MB/s|M003-260806 [1dabee920a88]'
+  - '[4.63 Mbps] 🇺🇸US_3317|1.1MB/s|K001-260618 [1e108dea2468]'
+  - '[测速失败] 🇺🇸US_3016|533KB/s|R002-260618 [1e846909f8b3]'
+  - '[测速失败] 🇺🇸US_3209|843KB/s|B004-260618 [1f2e18090836]'
+  - '[19.00 Mbps] 🇺🇸US_144|7.9MB/s|R002-260618 [2031b741041b]'
+  - '[测速失败] 🇺🇸US_138|594KB/s|R002-260618 [20a2f321a91a]'
+  - '[4.70 Mbps] 🇺🇸US_2068|741KB/s|Z001-260618 [220e06cfe691]'
+  - '[66.11 Mbps] 🇨🇦CA_101|1.1MB/s|R002-260618 [246c034ee912]'
+  - '[测速失败] 🇺🇸US_2469|3.8MB/s|B006-260618 [255ee7314a36]'
+  - '[测速失败] 🇺🇸US_3850|2.5MB/s|M003-260806 [2675ec760808]'
+  - '[23.05 Mbps] 🇺🇸US_2|6.6MB/s|R002-260618 [28f82e61f675]'
+  - '[17.06 Mbps] 🇺🇸US_2053|8.2MB/s|Z001-260618 [29360eefd183]'
+  - '[21.99 Mbps] 🇺🇸US_2060|7.5MB/s|Z001-260618 [2b7e59ddc74e]'
+  - '[21.78 Mbps] 🇺🇸US_2063|7.1MB/s|Z001-260618 [2c43c19aaf35]'
+  - '[21.18 Mbps] 🇺🇸US_2401|6.4MB/s|R002-260618 [2d15f9cc49f1]'
+  - '[23.00 Mbps] 🇺🇸US_182|7.0MB/s|R002-260618 [2de002ba6865]'
+  - '[3.96 Mbps] 🇺🇸US_3190|827KB/s|A004-260618 [2e185df50fc9]'
+  - '[21.25 Mbps] 🇺🇸US_2051|8.1MB/s|Z001-260618 [30cfa90fb438]'
+  - '[20.85 Mbps] 🇺🇸US_4|7.6MB/s|R002-260618 [3292f45e48e5]'
+  - '[22.12 Mbps] 🇺🇸US_1515|7.1MB/s|K001-260618 [3308daa59e5e]'
+  - '[测速失败] 🇺🇸US_2501|1.4MB/s|M003-260806 [34c20f45964d]'
+  - '[22.30 Mbps] 🇺🇸US_139|8.2MB/s|R002-260618 [39054f90cbcc]'
+  - '[21.87 Mbps] 🇺🇸US_2040|7.7MB/s|Z001-260618 [392f94e4e674]'
+  - '[7.79 Mbps] 🇯🇵JP_97|542KB/s|B006-260618 [3a8bc5f38d1f]'
+  - '[18.85 Mbps] 🇺🇸US_2048|6.9MB/s|Z001-260618 [3ab61f94ee5a]'
+  - '[199.24 Mbps] 🇺🇸US_2015|918KB/s|K001-260618 [3b14eaa4630a]'
+  - '[23.00 Mbps] 🇺🇸US_2033|6.5MB/s|Z001-260618 [3b83a31c3e93]'
+  - '[22.33 Mbps] 🇺🇸US_2049|8.6MB/s|Z001-260618 [3d59a7251372]'
+  - '[22.30 Mbps] 🇺🇸US_3290|8.1MB/s|P002-260618 [3d6858c0edb1]'
+  - '[17.03 Mbps] 🇺🇸US_1831|7.1MB/s|R002-260618 [430dc52727da]'
+  - '[18.77 Mbps] 🇺🇸US_2062|7.5MB/s|Z001-260618 [438ebe9e0acb]'
+  - '[4.50 Mbps] 🇲🇽MX_37|768KB/s|R002-260618 [4414f12f0fa0]'
+  - '[3.20 Mbps] 🇺🇸US_3048|560KB/s|K001-260618 [44e66f68a8c0]'
+  - '[57.47 Mbps] 🇨🇦CA_158|938KB/s|A004-260618 [45226a0a01ba]'
+  - '[21.72 Mbps] 🇺🇸US_2023|3.7MB/s|R002-260618 [46f138140335]'
+  - '[18.93 Mbps] 🇺🇸US_2400|7.7MB/s|R002-260618 [4a53bd159496]'
+  - '[23.17 Mbps] 🇺🇸US_2050|8.7MB/s|Z001-260618 [4aae74a8ec5d]'
+  - '[22.27 Mbps] 🇺🇸US_1721|3.5MB/s|R002-260618 [4ac5d05f7655]'
+  - '[22.01 Mbps] 🇺🇸US_2028|6.6MB/s|Z001-260618 [4c0b22ce15de]'
+  - '[35.78 Mbps] 🇺🇸US_2024|1.4MB/s|R002-260618 [4d2563e6778f]'
+  - '[22.09 Mbps] 🇺🇸US_2052|2.5MB/s|Z001-260618 [4da541c0a208]'
+  - '[测速失败] 🇺🇸US_3008|1.0MB/s|M003-260806 [4e2245ed8b4b]'
+  - '[22.02 Mbps] 🇺🇸US_2066|8.9MB/s|Z001-260618 [4f658b67b1a5]'
+  - '[13.00 Mbps] 🇮🇹IT_3|527KB/s|A001-260618 [50a7584c8d6d]'
+  - '[18.95 Mbps] 🇺🇸US_2044|9.6MB/s|Z001-260618 [51bfbe85d4bd]'
+  - '[35.39 Mbps] 🇺🇸US_1561|1.5MB/s|R002-260618 [52d5ec4afb4c]'
+  - '[23.20 Mbps] 🇺🇸US_2032|6.0MB/s|Z001-260618 [5345a03e49c5]'
+  - '[21.93 Mbps] 🇺🇸US_149|7.5MB/s|R002-260618 [5385a051842e]'
+  - '[32.02 Mbps] 🇺🇸US_530|1.8MB/s|C001-260618 [53d84a27b227]'
+  - '[22.74 Mbps] 🇺🇸US_153|6.1MB/s|R002-260618 [54beab705838]'
+  - '[22.93 Mbps] 🇺🇸US_164|6.9MB/s|R002-260618 [57beb1e2a7df]'
+  - '[23.07 Mbps] 🇺🇸US_2055|7.3MB/s|Z001-260618 [5c0a5f80b5cc]'
+  - '[7.65 Mbps] 🇺🇸US_2209|672KB/s|Z001-260618 [5c20605a7931]'
+  - '[18.84 Mbps] 🇺🇸US_2041|7.7MB/s|Z001-260618 [5cc7fbd844f5]'
+  - '[26.13 Mbps] 🇺🇸US_1509|3.8MB/s|C001-260618 [5f28119a3a6c]'
+  - '[测速失败] 🇺🇸US_3047|1.0MB/s|K001-260618 [61cd8e7441f7]'
+  - '[21.83 Mbps] 🇺🇸US_53|6.3MB/s|R002-260618 [64978f0d8d4f]'
+  - '[56.20 Mbps] 🇺🇸US_2459|801KB/s|M003-260806 [6951d6d598e7]'
+  - '[31.25 Mbps] 🇺🇸US_512|1.6MB/s|A004-260618 [6a008d221020]'
+  - '[22.96 Mbps] 🇺🇸US_2399|8.1MB/s|R002-260618 [6d991c02cb37]'
+  - '[24.85 Mbps] 🇺🇸US_582|2.8MB/s|A004-260618 [6e49619c49a3]'
+  - '[23.01 Mbps] 🇺🇸US_158|3.8MB/s|R002-260618 [6e8a0676eb8f]'
+  - '[14.69 Mbps] 🇺🇸US_3974|680KB/s|M003-260806 [6eac79c1df16]'
+  - '[22.38 Mbps] 🇺🇸US_202|6.0MB/s|R002-260618 [712a67040d3e]'
+  - '[测速失败] 🇨🇦CA_15|1.1MB/s|A004-260618 [7361f2e1ccba]'
+  - '[26.10 Mbps] 🇺🇸US_2280|1.4MB/s|Q001-260618 [745b8f1fb4ac]'
+  - '[18.93 Mbps] 🇺🇸US_1214|8.9MB/s|P002-260618 [74cc55d252c8]'
+  - '[21.91 Mbps] 🇺🇸US_2036|6.7MB/s|Z001-260618 [787b87b5b46f]'
+  - '[17.95 Mbps] 🇺🇸US_2061|6.5MB/s|Z001-260618 [7960b7d8270d]'
+  - '[4.69 Mbps] 🇺🇸US_2402|800KB/s|R002-260618 [79736b9837f6]'
+  - '[19.02 Mbps] 🇺🇸US_56|6.9MB/s|R002-260618 [7f896f6e4192]'
+  - '[5.82 Mbps] 🇲🇽MX_40|518KB/s|R002-260618 [8153d1b7016b]'
+  - '[22.85 Mbps] 🇺🇸US_193|6.7MB/s|R002-260618 [81fd24a10fa2]'
+  - '[测速失败] 🇨🇦CA_20|1.1MB/s|M003-260806 [82ce3f4f61f0]'
+  - '[14.46 Mbps] 🇺🇸US_3905|1.8MB/s|M003-260806 [831e4e4532bd]'
+  - '[130.99 Mbps] 🇺🇸US_1974|1.0MB/s|C001-260618 [86fef16c0601]'
+  - '[22.97 Mbps] 🇺🇸US_2031|7.8MB/s|Z001-260618 [8836c8de67d2]'
+  - '[测速失败] 🇺🇸US_2923|699KB/s|B006-260618 [8a5e6e33d2dc]'
+  - '[23.08 Mbps] 🇺🇸US_140|7.8MB/s|R002-260618 [8adea5513ae3]'
+  - '[8.76 Mbps] 🇺🇸US_3210|1.0MB/s|B004-260618 [8cbcdfae8ec7]'
+  - '[25.23 Mbps] 🇺🇸US_1027|2.5MB/s|P002-260618 [9052ae00d4b1]'
+  - '[3.71 Mbps] 🇺🇸US_3973|883KB/s|M003-260806 [9113cfb1407b]'
+  - '[52.01 Mbps] 🇨🇦CA_146|1015KB/s|R002-260618 [916faeccc248]'
+  - '[测速失败] 🇺🇸US_3058|643KB/s|M003-260806 [92448d0780da]'
+  - '[测速失败] 🇨🇦CA_19|933KB/s|A004-260618 [928015590646]'
+  - '[测速失败] 🇨🇦CA_5|1.1MB/s|A004-260618 [9292c5147738]'
+  - '[测速失败] 🇺🇸US_3034|897KB/s|B004-260618 [931d56b74920]'
+  - '[21.79 Mbps] 🇺🇸US_151|8.8MB/s|R002-260618 [9337b5308008]'
+  - '[23.04 Mbps] 🇺🇸US_2057|9.5MB/s|Z001-260618 [942c3da68a72]'
+  - '[15.35 Mbps] 🇮🇹IT_25|529KB/s|M003-260806 [97dfb1fa49fe]'
+  - '[2.49 Mbps] 🇩🇪DE_125|540KB/s|B007-260618 [97ed048c60d4]'
+  - '[23.19 Mbps] 🇺🇸US_2064|7.4MB/s|Z001-260618 [993eae8a3565]'
+  - '[38.16 Mbps] 🇺🇸US_322|1.3MB/s|A004-260618 [9c387d7778ae]'
+  - '[75.14 Mbps] 🇺🇸US_2457|916KB/s|M003-260806 [9c4658b43433]'
+  - '[18.78 Mbps] 🇺🇸US_446|10.0MB/s|R002-260618 [9e4a386c3d75]'
+  - '[22.28 Mbps] 🇺🇸US_2038|6.0MB/s|Z001-260618 [9e7087a1c88e]'
+  - '[测速失败] 🇺🇸US_3069|1.2MB/s|M003-260806 [9eaa2bb564ac]'
+  - '[9.13 Mbps] 🇨🇦CA_88|1.0MB/s|R002-260618 [9f955ef46888]'
+  - '[44.15 Mbps] 🇺🇸US_877|1.7MB/s|A004-260618 [a23983fe63d6]'
+  - '[24.87 Mbps] 🇺🇸US_1249|1.7MB/s|P002-260618 [a3b6db8e4948]'
+  - '[测速失败] 🇨🇦CA_237|575KB/s|Z001-260618 [a3de170161f9]'
+  - '[0.53 Mbps] 🇺🇸US_3294|559KB/s|M003-260806 [a540a6874865]'
+  - '[22.99 Mbps] 🇺🇸US_2034|6.4MB/s|Z001-260618 [a5c158df794d]'
+  - '[53.15 Mbps] 🇺🇸US_2460|887KB/s|B004-260618 [a5f3afe7e6bc]'
+  - '[测速失败] 🇨🇦CA_29|923KB/s|A004-260618 [a7d7c6d55600]'
+  - '[15.68 Mbps] 🇺🇸US_1200|1.5MB/s|K001-260618 [a9843fe8c912]'
+  - '[3.50 Mbps] 🇺🇸US_3217|881KB/s|M003-260806 [aa9ec94da73e]'
+  - '[测速失败] 🇺🇸US_3316|1.2MB/s|B007-260618 [ab2af0b79abd]'
+  - '[32.47 Mbps] 🇺🇸US_862|1.5MB/s|A004-260618 [ac47f27ab3ac]'
+  - '[测速失败] 🇺🇸US_3970|1.4MB/s|M003-260806 [ac54414f0c46]'
+  - '[22.64 Mbps] 🇺🇸US_2046|8.0MB/s|Z001-260618 [b05fcca92982]'
+  - '[测速失败] 🇨🇦CA_42|1.1MB/s|A004-260618 [b1c5a6837fed]'
+  - '[1.65 Mbps] 🇳🇱NL_107|560KB/s|M003-260806 [b3e6ebf22940]'
+  - '[测速失败] 🇺🇸US_3050|972KB/s|K001-260618 [b56892e2141b]'
+  - '[18.47 Mbps] 🇺🇸US_1722|9.9MB/s|R002-260618 [b61cb38d407a]'
+  - '[7.78 Mbps] 🇺🇸US_3189|1.7MB/s|M003-260806 [b714f110f920]'
+  - '[22.09 Mbps] 🇺🇸US_1832|7.5MB/s|R002-260618 [b7b2d2d4c08c]'
+  - '[4.39 Mbps] 🇺🇸US_1836|1.4MB/s|A004-260618 [b8aa193ef24d]'
+  - '[18.80 Mbps] 🇺🇸US_188|8.1MB/s|R002-260618 [bb440755d999]'
+  - '[22.30 Mbps] 🇺🇸US_2011|6.1MB/s|K001-260618 [bbbb873a27b2]'
+  - '[18.93 Mbps] 🇺🇸US_1830|8.2MB/s|R002-260618 [c3dbb088df2e]'
+  - '[61.06 Mbps] 🇨🇦CA_66|1.1MB/s|R002-260618 [c78de1f4c93e]'
+  - '[147.23 Mbps] 🇺🇸US_2069|1.0MB/s|Z001-260618 [ca77a5e26317]'
+  - '[23.12 Mbps] 🇺🇸US_2059|9.5MB/s|Z001-260618 [cb0d28107655]'
+  - '[5.77 Mbps] 🇺🇸US_3049|1.2MB/s|K001-260618 [cb8d0c9249a2]'
+  - '[23.18 Mbps] 🇺🇸US_2042|8.0MB/s|Z001-260618 [cbcdd2d4d131]'
+  - '[23.21 Mbps] 🇺🇸US_2026|6.1MB/s|Z001-260618 [cce2992a4532]'
+  - '[64.80 Mbps] 🇨🇦CA_52|1.1MB/s|A004-260618 [cd843629eab6]'
+  - '[18.94 Mbps] 🇺🇸US_152|10.9MB/s|R002-260618 [ce16b8c715e7]'
+  - '[22.64 Mbps] 🇺🇸US_2027|2.8MB/s|Z001-260618 [ce584984e94b]'
+  - '[23.05 Mbps] 🇺🇸US_2037|2.0MB/s|Z001-260618 [d04217df3fcc]'
+  - '[4.49 Mbps] 🇺🇸US_3296|1.3MB/s|B004-260618 [d0df08170518]'
+  - '[22.13 Mbps] 🇺🇸US_2058|7.6MB/s|Z001-260618 [d2f2aa048590]'
+  - '[18.78 Mbps] 🇺🇸US_1987|8.7MB/s [d4a1bf05a3c6]'
+  - '[测速失败] 🇺🇸US_2071|633KB/s [d545814dee0b]'
+  - '[测速失败] 🇺🇸US_3218|1.2MB/s|M003-260806 [d7b2f161e226]'
+  - '[22.77 Mbps] 🇺🇸US_2022|7.5MB/s|R002-260618 [e0f37ee6b8b8]'
+  - '[40.21 Mbps] 🇺🇸US_3236|549KB/s|B004-260618 [e1b6af80fcf2]'
+  - '[18.66 Mbps] 🇺🇸US_60|8.9MB/s|R002-260618 [e1bb5449153f]'
+  - '[14.58 Mbps] 🇺🇸US_3277|1020KB/s|M003-260806 [e4f16418c8e2]'
+  - '[21.31 Mbps] 🇺🇸US_143|5.1MB/s|R002-260618 [e50d3013ea8a]'
+  - '[25.73 Mbps] 🇺🇸US_2014|1.1MB/s|K001-260618 [e59cfdc23554]'
+  - '[35.22 Mbps] 🇺🇸US_3022|1.4MB/s|K001-260618 [e60a1953d0ec]'
+  - '[12.11 Mbps] 🇮🇹IT_24|524KB/s|A001-260618 [e8cbdc4236e2]'
+  - '[22.16 Mbps] 🇺🇸US_3072|3.0MB/s|P002-260618 [e939bc14f538]'
+  - '[20.15 Mbps] 🇺🇸US_142|8.0MB/s|R002-260618 [e9d3f0ff1971]'
+  - '[9.21 Mbps] 🇺🇸US_2487|1.2MB/s|B004-260618 [eb4120680412]'
+  - '[33.55 Mbps] 🇨🇦CA_23|1.1MB/s|B007-260618 [ed0ae81fc7a1]'
+  - '[测速失败] 🇺🇸US_3972|1.2MB/s|M003-260806 [f07048f8113e]'
+  - '[36.74 Mbps] 🇺🇸US_3070|1.2MB/s|M003-260806 [f20b68a3ab71]'
+  - '[4.38 Mbps] 🇺🇸US_1562|763KB/s|R002-260618 [f485c49773a6]'
+  - '[18.92 Mbps] 🇺🇸US_2054|10.5MB/s|Z001-260618 [f5c4430d270d]'
+  - '[22.22 Mbps] 🇺🇸US_157|8.5MB/s|R002-260618 [f60433afb5c8]'
+  - '[18.08 Mbps] 🇺🇸US_2039|3.6MB/s|Z001-260618 [f6f2a6274505]'
+  - '[21.12 Mbps] 🇺🇸US_1117|2.1MB/s [f833098c6e08]'
+  - '[9.75 Mbps] 🇲🇽MX_38|516KB/s|B006-260618 [f87ff716e791]'
+  - '[21.91 Mbps] 🇺🇸US_2045|7.9MB/s|Z001-260618 [f8d5c08f0046]'
+  - '[65.40 Mbps] 🇺🇸US_827|1.2MB/s|P002-260618 [fb09e3e90b8c]'
+  - '[13.50 Mbps] 美国(yudou99.com 玉豆分享) (11)'
+  - '[8.65 Mbps] 俄罗斯(yudou99.com 玉豆分享) (2)'
+  - '[9.84 Mbps] 俄罗斯(yudou99.com 玉豆分享) (3)'
+rule-providers:
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+    path: ./rules/LocalAreaNetwork.list
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+    path: ./rules/BanAD.list
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+    path: ./rules/BanProgramAD.list
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+    path: ./rules/GoogleCN.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
+    path: ./rules/SteamCN.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
+    path: ./rules/Microsoft.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
+    path: ./rules/Apple.list
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+    path: ./rules/ProxyMedia.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
+    path: ./rules/Telegram.list
+    interval: 86400
+  ProxyLite:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list
+    path: ./rules/ProxyLite.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+    path: ./rules/ChinaDomain.list
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+    path: ./rules/ChinaCompanyIp.list
+    interval: 86400
+rules:
+- DOMAIN-SUFFIX,nodebuf.com,🚀 节点选择
+- RULE-SET,LocalAreaNetwork,🎯 全球直连
+- RULE-SET,BanAD,🛑 全球拦截
+- RULE-SET,BanProgramAD,🍃 应用净化
+- RULE-SET,GoogleCN,🎯 全球直连
+- RULE-SET,SteamCN,🎯 全球直连
+- RULE-SET,Microsoft,Ⓜ️ 微软服务
+- RULE-SET,Apple,🍎 苹果服务
+- RULE-SET,ProxyMedia,🌍 国外媒体
+- RULE-SET,Telegram,📲 电报信息
+- RULE-SET,ProxyLite,🚀 节点选择
+- RULE-SET,ChinaDomain,🎯 全球直连
+- RULE-SET,ChinaCompanyIp,🎯 全球直连
+- GEOIP,CN,🎯 全球直连
+- MATCH,🐟 漏网之鱼
